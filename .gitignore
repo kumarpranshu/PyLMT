@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Astronomical data (never commit images)
+*.fits
+*.fit
+*.FIT
+*.fz
+
+# Pipeline state and outputs
+*.json
+*.zip
+*.pdf
+*.csv
+*.png
+gallery/
+difference_images/
+PyLMT_outputs/
+
+# Secrets and environment
+.env
+*.cfg
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

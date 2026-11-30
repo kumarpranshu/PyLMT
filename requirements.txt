@@ -1,0 +1,18 @@
+# Upper bounds reflect what this code relies on:
+#   numpy < 2         -> code uses np.float_ (removed in NumPy 2.0)
+#   tensorflow < 2.16 -> models are legacy .hdf5 loaded with tf.keras (Keras 2)
+#   astroquery < 0.4.8 -> uses the legacy SIMBAD 'otype(opt)' votable field
+# Replace with the exact versions you ran (pip freeze) if you have them.
+numpy>=1.21,<2
+scipy
+astropy>=5.0
+photutils>=1.5,<2
+astroalign
+astroquery>=0.4.6,<0.4.8
+sep
+tensorflow>=2.8,<2.16
+pandas
+matplotlib
+fpdf2
+pillow
+requests
