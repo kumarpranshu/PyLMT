@@ -185,10 +185,6 @@ PASP, 138(10), 104503. [doi:10.1088/1538-3873/aea3e4](https://doi.org/10.1088/15
 }
 ```
 
-## Author
-
-**Kumar Pranshu**: design and development of the pipeline.
-
 ## Acknowledgements
 
 Thanks to the ILMT collaboration. The two astrometric alignment variants (`WCS_align_Paul.py`, `WCS_align_vibhore.py`) correspond to the astrometric calibration approaches of Paul Hickson and Vibhore Negi. The `FunArray` padded-slicing helper is adapted from a Stack Overflow answer by M. Seifert. `remove_wcs` in `cutout.py` is adapted from [AutoPhOT](https://github.com/Astro-Sean/autophot).
