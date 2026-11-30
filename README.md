@@ -128,11 +128,7 @@ Each PDF entry shows science, reference and difference cutouts, along with coord
 This is research code. It was developed during active ILMT operations, so it reflects the constraints of real-time observing rather than software-engineering best practice. It is released as used for the publications below, so that the results can be reproduced. Known issues:
 
 - **Built specifically for ILMT:** frame geometry, header keywords and the observatory code (`N50`) are assumed throughout.
-- **`advanced_filtering=False` crashes at the zip step,** because the filtered files are always zipped. The operational setup in `Bash_PyLMT.py` uses `True`.
 - **SkyBoT outages are not flagged:** if the query fails and the JPL fallback is off (the default), the candidate is marked as not a known solar-system object.
-- **The restart check in `PyLMT.sh` is wrong:** it checks the exit status of `rsync`, not of the Python script.
-- **The Alard–Lupton kernel is incomplete:** line continuations in `Alard_Lupton()` mean it uses only its first terms. Bramich (the default) is not affected.
-- **No RA wrap-around:** frame pairing doesn't handle RA near 0h.
 - **Older library versions needed:** the code needs NumPy < 2 (it uses `np.float_`) and loads models in legacy HDF5 Keras format.
 
 Contributions are welcome.
